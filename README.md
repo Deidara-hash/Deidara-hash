@@ -11,6 +11,5 @@
 <br>
 <sub>thanks for visiting ✨</sub>
 <br>
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&color=8b5cf6&style=flat-square&label=visitors" />
 <br><br>
 </div>
