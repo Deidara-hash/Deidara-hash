@@ -2,7 +2,7 @@
 <img src="./assets/anime.jpeg" width="25%" align="right" />
 <br><br>
 <pre>
-    🎓 Student • Cyber Security • Networks
+    🎓 Student • Security Engineering • Network Engineering
     💻 Full-Stack dev • Systems programming
     🔌 Hardware • Electronics • Circuit tinkering
     📊 Data Science • Game dev
